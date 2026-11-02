@@ -22,7 +22,7 @@ flowchart LR
 
 ## 3. Prerequisites
 
-- Camel JBang (see [setup](../../docs/setup-camel-jbang.md))
+- Camel JBang (see `docs/setup-camel-jbang.md`; when copied into a POC the link is `../../docs/setup-camel-jbang.md`)
 - Anything else, with the exact version tested
 
 ## 4. Installation
