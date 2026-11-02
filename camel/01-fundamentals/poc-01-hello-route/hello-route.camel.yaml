@@ -1,0 +1,21 @@
+# Timer -> header -> exchange property -> body -> log.
+# Shows the three parts of every Camel route: a consumer (from), processing steps, and output (here: the log).
+- route:
+    id: hello-route
+    from:
+      uri: timer:hello
+      parameters:
+        period: "{{hello.period}}"
+        repeatCount: "{{hello.count}}"
+        includeMetadata: true          # Camel 4: without this the timer adds no CamelTimer* headers
+      steps:
+        - setHeader:                   # headers travel with the message (and to the next endpoint)
+            name: target
+            constant: "{{hello.target}}"
+        - setProperty:                 # exchange properties stay inside this exchange only
+            name: runNumber
+            simple: "${header.CamelTimerCounter}"
+        - setBody:
+            simple: "Hello ${header.target}! (message ${exchangeProperty.runNumber} of {{hello.count}})"
+        - log:
+            message: "body=[${body}] target=[${header.target}] runNumber=[${exchangeProperty.runNumber}]"
