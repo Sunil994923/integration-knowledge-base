@@ -36,6 +36,7 @@ camel/
 ├── README.md                    you are here
 ├── docs/                        setup, troubleshooting, interview questions (shared by all POCs)
 ├── templates/                   README template every POC follows
+├── reference/                   third-party code for study (apache/camel-examples snapshot), not my work
 ├── 01-fundamentals/
 │   ├── README.md                module overview + list of POCs
 │   └── poc-01-hello-route/
@@ -44,6 +45,10 @@ camel/
 │       └── application.properties
 └── 02-… to 12-…                 same pattern
 ```
+
+## Reference examples
+
+[reference/](reference/) holds an unmodified snapshot of the official [apache/camel-examples](https://github.com/apache/camel-examples) (Apache License 2.0), with a table mapping upstream examples to the modules here. It is study material, not my work, and is excluded from this repository's language statistics.
 
 ## Conventions
 
@@ -60,4 +65,4 @@ camel/
 
 ## License
 
-[MIT](LICENSE). Examples are my own work. Apache Camel is a trademark of the Apache Software Foundation.
+[MIT](LICENSE) for my own work (everything outside `reference/`). `reference/apache-camel-examples/` is © The Apache Software Foundation under the Apache License 2.0; see its `LICENSE.txt` and `NOTICE.txt`. Apache Camel is a trademark of the Apache Software Foundation.
