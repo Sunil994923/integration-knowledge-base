@@ -1,0 +1,33 @@
+# Designer / Eclipse workspace
+.metadata/
+.recommenders/
+bin/
+*.class
+
+# Integration Server runtime output (never commit a whole IS install)
+logs/
+*.log
+WmRepository*/
+audit/
+
+# Secrets: keystores, truststores, passwords, license keys
+.env
+*.env
+!.env.example
+*.jks
+*.p12
+*.pfx
+*.pem
+*.key
+*licenseKey*.xml
+*license*.xml
+
+# Product installers and fixes (licensed software, large binaries)
+*.exe
+*.msi
+
+# IDE / OS
+.idea/
+.vscode/
+.DS_Store
+Thumbs.db
