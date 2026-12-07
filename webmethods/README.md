@@ -38,7 +38,7 @@ Before every commit, ask: *could someone tell which company or client this came 
 ## Related repositories
 
 - `camel`: the Camel side of the migration notes (module 12).
-- [order-integration-hub](https://github.com/Sunil994923/order-integration-hub): the same integration patterns implemented with Apache Camel and Kafka.
+- [order-integration-hub](https://github.com/Sunil994923/engineering-portfolio/tree/main/projects/order-integration-hub): the same integration patterns implemented with Apache Camel and Kafka.
 
 ## License
 

@@ -60,7 +60,7 @@ camel/
 
 ## Related repositories
 
-- [order-integration-hub](https://github.com/Sunil994923/order-integration-hub): Camel inside a Spring Boot service with Kafka, idempotent consumer, wire tap and dead-letter topic.
+- [order-integration-hub](https://github.com/Sunil994923/engineering-portfolio/tree/main/projects/order-integration-hub): Camel inside a Spring Boot service with Kafka, idempotent consumer, wire tap and dead-letter topic.
 - `webmethods`: the webMethods side of [12-webmethods-migration](12-webmethods-migration/).
 
 ## License
