@@ -1,0 +1,5 @@
+# Rules for markdownlint-cli2 (used by .github/workflows/docs-check.yml)
+default: true
+MD013: false   # line length: prose is easier to edit without hard wraps
+MD033: false   # allow small inline HTML (badges, <br>)
+MD041: false   # first line does not have to be a heading

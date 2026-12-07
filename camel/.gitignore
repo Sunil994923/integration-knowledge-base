@@ -1,0 +1,26 @@
+# Camel JBang runtime/work folders
+.camel-jbang/
+.camel-jbang-run/
+target/
+*.log
+
+# Runtime output of file-based POCs (keep sample-data/ and expected-output/ committed)
+**/work/
+**/output/
+
+# Local secrets and overrides: commit *.example files instead
+.env
+*.env
+!.env.example
+application-local.properties
+*.jks
+*.p12
+*.pem
+*.key
+
+# IDE / OS
+.idea/
+*.iml
+.vscode/
+.DS_Store
+Thumbs.db
