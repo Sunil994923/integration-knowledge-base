@@ -1,0 +1,42 @@
+# Root copy of the docs-check workflow that each of these folders had in its old repository:
+# camel, webmethods. Markdown style + broken links, on change and once a month.
+name: docs-check
+
+on:
+  push:
+    branches: [main]
+    paths:
+      - 'camel/**'
+      - 'webmethods/**'
+      - '.github/workflows/docs-check.yml'
+  pull_request:
+    paths:
+      - 'camel/**'
+      - 'webmethods/**'
+      - '.github/workflows/docs-check.yml'
+  schedule:
+    - cron: "0 3 1 * *"
+  workflow_dispatch:
+
+permissions:
+  contents: read
+
+jobs:
+  docs:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v5
+
+      - name: Lint Markdown
+        uses: DavidAnson/markdownlint-cli2-action@v20
+        with:
+          globs: |
+            camel/**/*.md
+            webmethods/**/*.md
+            !camel/reference/apache-camel-examples/**
+
+      - name: Check links
+        uses: lycheeverse/lychee-action@v2
+        with:
+          args: --no-progress --max-retries 2 --exclude-loopback --exclude-path camel/reference/apache-camel-examples "./camel/**/*.md" "./webmethods/**/*.md"
+          fail: true
