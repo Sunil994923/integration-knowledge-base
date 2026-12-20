@@ -1,18 +1,7 @@
-# 12 · webMethods-to-Camel migration
+# camel/12-webmethods-migration has moved
 
-General, public concepts only. No employer code or project details.
+This repository was split into focused repositories in December 2026 and is now archived. Its full commit history moved with the content.
 
-## Topics
+It now lives in **[camel-integration-patterns/12-webmethods-migration](https://github.com/Sunil994923/camel-integration-patterns/tree/main/12-webmethods-migration)**.
 
-- Concept mapping: Flow service to route, document type to JSON schema/POJO, trigger to consumer
-- Pub/sub with Universal Messaging compared with Kafka/JMS
-- Error handling: try/catch sequences compared with `onException`
-- Re-implementing a sample flow service as a Camel route
-
-## POCs
-
-| POC | What it shows | Status |
-| --- | --- | --- |
-| poc-01-concept-mapping | Side-by-side table with small examples | Planned |
-
-New POCs follow [the POC template](../templates/poc-readme-template.md).
+Start at my profile for the full map: [github.com/Sunil994923](https://github.com/Sunil994923).
